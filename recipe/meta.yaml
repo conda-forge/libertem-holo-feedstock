@@ -24,7 +24,7 @@ requirements:
     - python >={{ python_min }}
     - libertem
     - numpy
-    - numba
+    - "numba <0.66"
     - ncempy
     - scipy
     - sparse
